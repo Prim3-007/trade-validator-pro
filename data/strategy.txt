@@ -1,0 +1,121 @@
+Master Trading Strategy Rulebook
+1. Core Risk Management & Allocation
+The Golden Rule: Never invest money you cannot afford to lose.
+
+Position Sizing:
+
+Stocks: Limit exposure to 10% of your total portfolio per position.
+
+Options: Never invest more than 1% of your portfolio per position. Allocate max 10% of total portfolio to options.
+
+Portfolio Construction ($5k - $10k Starter):
+
+30% Long-Term: Buy-and-Hold Tech Giants (e.g., Apple, Nvidia, Meta).
+
+50% Mid-Term: AI Signals diversified across industries (Tech, Biotech, Fintech, Energy) and ownership types (Retail vs. Institutional).
+
+10% Small Caps: High growth potential (Quantum, Nuclear, Space).
+
+10% Short-Term: Earnings plays, Momentum, and IPO hypes.
+
+2. Technical Analysis Rules (Buying & Selling)
+RSI (Relative Strength Index):
+
+BUY Signal: When RSI falls below 0.25 (Oversold).
+
+SELL Signal: When RSI goes above 0.75 (Overbought).
+
+Note: This strategy uses a 0-1 scale (equivalent to 25/75 on standard charts).
+
+Momentum:
+
+Use the "Momentum" metric to find stocks where positive news is driving price up.
+
+Sell Signal: If "Short Interest Ratio" goes UP but Earnings do NOT follow the price growth.
+
+Value at Risk (VaR):
+
+Buy the Dip: A 1% VaR indicates the stock just had its worst 1% performance (panic selling). This is often a buying opportunity.
+
+Short Interest:
+
+Sell Signal: Short Interest Ratio is going UP.
+
+Buy Signal: Short Interest Ratio is going DOWN.
+
+3. Fundamental Analysis (Valuation)
+EPS vs. Price Logic:
+
+BUY: If EPS growth is rising faster than the Stock Price (Shareholders are earning more value than the market realizes).
+
+SHORT/SELL: If Stock Price is rising faster than EPS growth (Price is inflated).
+
+PE Ratio (Price-to-Earnings):
+
+BUY: When PE is at its historical lowest.
+
+SELL: When PE is at its historical maximum.
+
+Pair Trading: Compare two competitors (e.g., Nvidia vs. AMD). If Price grew +100% for both, but EPS grew +120% for Nvidia and only +30% for AMD, Nvidia is the better trade (undervalued relative to growth).
+
+4. Specialized Playbooks
+A. The "Earnings Surprise" Play
+
+Indicator: Look for a purple "Earnings Prediction" score above 10.
+
+Pre-Earnings Strategy:
+
+Enter positions before the release if "Pre-Earnings Interest" (volume/social hype) is rising.
+
+Exit: Sell before the actual earnings announcement to avoid the "Volatility Crush".
+
+Post-Earnings Strategy:
+
+Dips: If a stock drops post-earnings but has strong fundamentals, use the "Short Term Dips" scanner to buy the fear.
+
+B. The "IPO" & "Social Hype" Play
+
+The Cycle: IPOs typically surge in Week 1 (FOMO), dip in Weeks 2-3 (Profit Taking), and grow in Months 4-6.
+
+Strategy:
+
+Option 1: Buy on Day 1, Sell within Week 1.
+
+Option 2: Wait and buy 3-4 weeks after IPO (buy the dip).
+
+Do NOT: Buy on Day 4 when hype is peaking.
+
+Nancy Pelosi / Politician Trade:
+
+Buy on Day 1 of the news disclosure. Sell on Day 4.
+
+If you miss Day 1, wait for Week 3. Do not chase the hype in the middle.
+
+C. The "S&P 500 Inclusion" Play
+
+Trigger: When a stock is announced to join the S&P 500.
+
+Action: Buy immediately after the announcement.
+
+Exit: Sell shortly before or after the effective inclusion date to catch the index fund buying wave.
+
+Warning: Expect a "Post-Inclusion Dip" after the date.
+
+5. Options Strategy (Advanced)
+Premium = Stop Loss: The amount you pay for the option is your maximum loss. Do not set a stop loss on the option price itself; control your risk by sizing your initial investment.
+
+The -50% Rule: To limit losses at 50%, simply invest half of what you intended. Even if the option goes to -100%, you only lost the original 50% amount.
+
+Implied Volatility (IV):
+
+Buy options when IV is low (cheap premiums).
+
+Be careful buying before earnings: IV is high, and the "crush" afterwards can make you lose money even if the stock goes up.
+
+Breakeven Calculation: (Strike Price + Premium) / Current Stock Price. Use this to see if the upside is realistic.
+
+Strategies:
+
+Call Spread: Buy a Call @ $50, Sell a Call @ $55. Limits cost and caps profit.
+
+Straddle: Buy a Call AND a Put at the same strike. Use when you expect a massive move but don't know the direction.

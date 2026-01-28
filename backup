@@ -1,0 +1,35 @@
+import streamlit as st
+from src.market_data import get_stock_data
+from src.rag_chain import get_trade_advice
+
+st.set_page_config(page_title="TradeValidator AI", page_icon="📈")
+
+st.title("📈 TradeValidator AI")
+st.write("Enter a stock ticker to validate it against your strategy rules.")
+
+# Input
+ticker = st.text_input("Stock Ticker (e.g., AAPL, TSLA)", "").upper()
+
+if st.button("Analyze Trade"):
+    if ticker:
+        with st.spinner(f"Fetching data for {ticker}..."):
+            # 1. Get Real-Time Data
+            data = get_stock_data(ticker)
+            
+            if data:
+                # Display Metrics
+                col1, col2, col3 = st.columns(3)
+                col1.metric("Price", f"${data['price']}")
+                col2.metric("RSI", data['rsi'])
+                col3.metric("Volume", f"{data['volume']:,}")
+                
+                st.divider()
+                
+                # 2. Get AI Advice
+                with st.spinner("Consulting the Rulebook..."):
+                    advice = get_trade_advice(ticker, data)
+                    st.markdown(advice)
+            else:
+                st.error("Could not fetch data. Check the ticker symbol.")
+    else:
+        st.warning("Please enter a ticker symbol.")
